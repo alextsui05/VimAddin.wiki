@@ -16,6 +16,7 @@ Missing Features
 -----
 * Block selection - this may be easier approached by working with mhutch's new vi mode rework.
 * Ctrl+F in vim actually should page down. How can we manage key bindings between the IDE and VimAddin?
+* [[Repeat last action]] by pressing [.].
 * Add the ones you care about here.
 
 License
