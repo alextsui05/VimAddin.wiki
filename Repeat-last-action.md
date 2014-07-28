@@ -1,3 +1,9 @@
 Supported actions so far
 -----
-None so far.
+- Insert [i, a, A]
+- Change [c]
+
+To be supported soon
+-----
+- Indent [>]
+- Unindent [<]
