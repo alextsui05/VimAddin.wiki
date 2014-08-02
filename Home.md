@@ -11,12 +11,13 @@ The feature set currently in this addin includes everything in the MonoDevelop c
 
 * [Repeated actions by murphyslaw480](https://github.com/mono/monodevelop/pull/293) has been merged into this addin.
 * G - Goto line [count] navigates to the specified line number.
+* Context mark - jump to the last caret position with [`].
+* [[Repeat last action]] by pressing [.].
 
 Missing Features
 -----
 * Block selection - this may be easier approached by working with mhutch's new vi mode rework.
 * Ctrl+F in vim actually should page down. How can we manage key bindings between the IDE and VimAddin?
-* [[Repeat last action]] by pressing [.].
 * Add the ones you care about here.
 
 License
