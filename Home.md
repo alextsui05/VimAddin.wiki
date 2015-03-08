@@ -25,6 +25,18 @@ Missing Features
 * Ctrl+R for redo
 * :b <substring> to open a tab with a file name matching the substring
 
+Discussion
+-----
+Have a problem or idea? Feel free to
+
+* Drop a line in [gitter.im](https://gitter.im/alextsui05/VimAddin)
+* Open up an issue on Github
+* Email me
+
+Preferably pick one of the two first bullets so other people can follow the discussion. By the way, there may be some discussion that happens on the Xamarin Forums. For instance, the unofficial vi modes thread that I post for help may be useful for getting context about how the addin came to be:
+
+* [vi modes feature integration [Xamarin Forums]](https://forums.xamarin.com/discussion/comment/95850?)
+
 License
 -----
 This addin is licensed under the [MIT license](http://opensource.org/licenses/MIT).
