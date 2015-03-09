@@ -16,6 +16,7 @@ The feature set currently in this addin includes everything in the MonoDevelop c
 
 Missing Features
 -----
+* z., zEnter, z-, keep cursor where it is, scroll the buffer up or down to make current line center, top, or bottom of display
 * 0 should go to beginning of line, just like $ goes to end of line
 * Block selection - this may be easier approached by working with mhutch's new vi mode rework.
 * Ctrl+F in vim actually should page down. How can we manage key bindings between the IDE and VimAddin?
